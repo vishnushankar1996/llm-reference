@@ -1,0 +1,16 @@
+# ccleaks-docs
+
+Markdown reference docs for Claude Code leaked features, architecture, and audit.
+Generated from analysis of the leaked `cli.js.map` sourcemap file.
+
+## Quick Start
+
+```bash
+git clone <your-repo-url>
+cd ccleaks-docs
+# Browse docs/ folder or open README.md
+```
+
+## License
+
+Educational and research purposes only. Not affiliated with Anthropic.
